@@ -434,7 +434,7 @@ export function OrderDetailView({
           <div className="panel-heading">
             <div>
               <p className="small-label accent-label">SAMPLE INVOICE</p>
-              <h2>ANTRIC. — {order.id}</h2>
+              <h2>CreoFashion. — {order.id}</h2>
             </div>
             <button
               className="button button-outline"

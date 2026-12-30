@@ -19,7 +19,7 @@ export default function Icon() {
         letterSpacing: -3,
       }}
     >
-      A<span style={{ color: "#c4d54b" }}>.</span>
+      C<span style={{ color: "#c4d54b" }}>.</span>
     </div>,
     size,
   );

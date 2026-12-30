@@ -89,7 +89,7 @@ export function DemoProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     try {
       const saved = JSON.parse(
-        localStorage.getItem("antric-showroom-v1") ?? "null",
+        localStorage.getItem("creofashion-showroom-v1") ?? "null",
       );
       if (
         saved &&
@@ -141,7 +141,7 @@ export function DemoProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (!ready) return;
     try {
-      localStorage.setItem("antric-showroom-v1", JSON.stringify(state));
+      localStorage.setItem("creofashion-showroom-v1", JSON.stringify(state));
     } catch {
       /* Continue in memory. */
     }

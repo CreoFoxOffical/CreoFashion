@@ -92,7 +92,7 @@ export const sampleAddress: DemoAddress = {
 };
 export const initialOffers: DemoOffer[] = [
   {
-    code: "ANTRIC10",
+    code: "CREOFASHION10",
     description: "10% off your first look",
     percent: 10,
     minimum: 999,

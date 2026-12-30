@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { ImageResponse } from "next/og";
 
-export const alt = "ANTRIC — Clothing for the everyday";
+export const alt = "CreoFashion — Clothing for the everyday";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -44,7 +44,7 @@ export default async function OpenGraphImage() {
             letterSpacing: -1,
           }}
         >
-          ANTRIC<span style={{ color: "#768b12" }}>.</span>
+          CreoFashion<span style={{ color: "#768b12" }}>.</span>
         </div>
         <div
           style={{

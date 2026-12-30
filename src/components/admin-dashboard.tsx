@@ -111,7 +111,7 @@ export function AdminDashboard() {
     const url = URL.createObjectURL(file);
     const link = document.createElement("a");
     link.href = url;
-    link.download = "antric-demo-orders.csv";
+    link.download = "creofashion-demo-orders.csv";
     link.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
@@ -147,7 +147,7 @@ export function AdminDashboard() {
     <main className="admin-shell">
       <aside className="admin-sidebar">
         <Link className="wordmark" href="/">
-          ANTRIC<span className="brand-mark">.</span>
+          CreoFashion<span className="brand-mark">.</span>
         </Link>
         <p className="small-label">STORE MANAGER</p>
         <nav aria-label="Admin navigation">
@@ -176,7 +176,7 @@ export function AdminDashboard() {
       <div className="admin-content">
         <div className="admin-topbar">
           <div>
-            <p className="small-label">ANTRIC / {section.toUpperCase()}</p>
+            <p className="small-label">CreoFashion / {section.toUpperCase()}</p>
           </div>
           <div>
             <span className="demo-pill">
@@ -201,7 +201,7 @@ export function AdminDashboard() {
               <p className="muted">
                 {section === "Overview"
                   ? "A look at sales, fulfillment and your catalog."
-                  : "Explore this part of the ANTRIC showroom."}
+                  : "Explore this part of the CreoFashion showroom."}
               </p>
             </div>
             <button className="button button-outline" onClick={exportOrders}>

@@ -1,6 +1,6 @@
-# ANTRIC
+# CreoFashion
 
-ANTRIC is a fashion e-commerce portfolio showroom built with Creofox's standard stack. It demonstrates a full customer shopping journey and a store-management dashboard using interactive sample data. No live commerce account is required.
+CreoFashion is a fashion e-commerce portfolio showroom built with Creofox's standard stack. It demonstrates a full customer shopping journey and a store-management dashboard using interactive sample data. No live commerce account is required.
 
 ## Local development
 
@@ -34,7 +34,7 @@ The tests exercise browsing, homepage image uniqueness, collection navigation, s
 
 ## Deploy
 
-The Creofox preview project is [antric-creofox](https://antric-creofox.netlify.app). The existing `netlify.toml` configures the Next.js build. Set `NEXT_PUBLIC_SITE_URL` to the public site URL for canonical links, social previews and the sitemap. Configure the remaining environment variables when the Neon services are available.
+Use the Render Blueprint in `render.yaml` to deploy the portfolio as a Node web service. Render supplies the external URL for canonical links and the sitemap. A custom domain can override it with `NEXT_PUBLIC_SITE_URL`.
 
 ## Portfolio features
 
@@ -44,7 +44,7 @@ The Creofox preview project is [antric-creofox](https://antric-creofox.netlify.a
 - Sample shipping, returns, privacy and terms pages, branded site icon, social sharing preview, canonical links, robots.txt and sitemap.
 - For a production client, the next stage is connecting Neon PostgreSQL and Neon Auth, real inventory, payment, shipping, email and operational services with approved business settings.
 
-Product names, prices, imagery and brand direction are sample content for review. Replace them with approved ANTRIC catalog and brand assets before opening the store for orders.
+Product names, prices, imagery and brand direction are sample content for review. Replace them with approved CreoFashion catalog and brand assets before opening the store for orders.
 
 ### Preview imagery
 

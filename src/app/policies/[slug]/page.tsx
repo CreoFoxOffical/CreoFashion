@@ -56,14 +56,14 @@ export default async function PolicyPage({
           </nav>
         </aside>
         <article className="policy-copy">
-          <p className="small-label accent-label">ANTRIC CUSTOMER CARE</p>
+          <p className="small-label accent-label">CreoFashion CUSTOMER CARE</p>
           <h1>
             {policy.title}
             <span className="brand-mark">.</span>
           </h1>
           <p className="muted">{policy.description}</p>
           <p className="policy-notice">
-            Portfolio preview · Sample policies for the ANTRIC concept.
+            Portfolio preview · Sample policies for the CreoFashion concept.
           </p>
           {policy.sections.map((section) => (
             <section key={section.title}>

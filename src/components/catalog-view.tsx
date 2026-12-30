@@ -185,7 +185,7 @@ export function CatalogView({ collection }: { collection?: Collection }) {
           style={{ background: collection.tone }}
         >
           <div>
-            <p className="small-label accent-label">THE ANTRIC EDIT</p>
+            <p className="small-label accent-label">THE CreoFashion EDIT</p>
             <h1>
               {title}
               <span className="brand-mark">.</span>

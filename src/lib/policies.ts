@@ -3,7 +3,7 @@ export const policies = [
     slug: "shipping",
     title: "Shipping & delivery",
     description:
-      "Explore how delivery would work when ANTRIC opens for orders.",
+      "Explore how delivery would work when CreoFashion opens for orders.",
     sections: [
       {
         title: "Delivery options",
@@ -22,7 +22,7 @@ export const policies = [
   {
     slug: "returns",
     title: "Returns & exchanges",
-    description: "A preview of the ANTRIC returns and exchanges experience.",
+    description: "A preview of the CreoFashion returns and exchanges experience.",
     sections: [
       {
         title: "Return window",
@@ -42,7 +42,7 @@ export const policies = [
     slug: "privacy",
     title: "Privacy",
     description:
-      "How the ANTRIC portfolio showroom handles its sample customer information.",
+      "How the CreoFashion portfolio showroom handles its sample customer information.",
     sections: [
       {
         title: "Sample information",
@@ -61,11 +61,11 @@ export const policies = [
   {
     slug: "terms",
     title: "Terms of use",
-    description: "Terms for exploring the ANTRIC portfolio showroom.",
+    description: "Terms for exploring the CreoFashion portfolio showroom.",
     sections: [
       {
         title: "Showroom access",
-        body: "ANTRIC is presented here as a fashion e-commerce concept. The imagery, prices, reviews, stock and offers are sample content for evaluating the shopping experience.",
+        body: "CreoFashion is presented here as a fashion e-commerce concept. The imagery, prices, reviews, stock and offers are sample content for evaluating the shopping experience.",
       },
       {
         title: "Demo orders and payments",

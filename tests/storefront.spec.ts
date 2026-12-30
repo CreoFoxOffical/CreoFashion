@@ -242,10 +242,10 @@ test("account offers email and mobile sign-in", async ({ page }) => {
     page.getByText("Sign in to continue with your shopping bag."),
   ).toBeVisible();
   await page
-    .getByRole("button", { name: "New to ANTRIC? Create an account" })
+    .getByRole("button", { name: "New to CreoFashion? Create an account" })
     .click();
   await expect(
-    page.getByRole("heading", { name: "Join ANTRIC." }),
+    page.getByRole("heading", { name: "Join CreoFashion." }),
   ).toBeVisible();
   await expect(page.getByLabel("Email address")).toBeVisible();
   await expect(page.getByLabel("Full name")).toBeVisible();
@@ -277,9 +277,9 @@ test("showroom checkout and linked admin fulfillment workflow", async ({
   await expect(
     page.getByRole("heading", { name: "Where should we deliver?" }),
   ).toBeVisible();
-  await page.getByLabel("Promo code").fill("ANTRIC10");
+  await page.getByLabel("Promo code").fill("CREOFASHION10");
   await page.getByRole("button", { name: "Apply", exact: true }).click();
-  await expect(page.getByText(/ANTRIC10 applied/)).toBeVisible();
+  await expect(page.getByText(/CREOFASHION10 applied/)).toBeVisible();
   await page.getByRole("button", { name: /Place demo order/ }).click();
   await expect(
     page.getByRole("heading", { name: "You're all set!" }),

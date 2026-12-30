@@ -10,23 +10,23 @@ import { siteUrl } from "@/lib/site";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "ANTRIC — Clothing for the everyday",
-    template: "%s | ANTRIC",
+    default: "CreoFashion — Clothing for the everyday",
+    template: "%s | CreoFashion",
   },
   description:
-    "Discover contemporary clothing, everyday essentials and considered collections from ANTRIC.",
+    "Discover contemporary clothing, everyday essentials and considered collections from CreoFashion.",
   openGraph: {
-    siteName: "ANTRIC",
+    siteName: "CreoFashion",
     type: "website",
     locale: "en_IN",
-    title: "ANTRIC — Clothing for the everyday",
+    title: "CreoFashion — Clothing for the everyday",
     description:
       "Considered essentials, streetwear and contemporary collections.",
     images: ["/opengraph-image"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "ANTRIC — Clothing for the everyday",
+    title: "CreoFashion — Clothing for the everyday",
     description:
       "Considered essentials, streetwear and contemporary collections.",
     images: ["/opengraph-image"],

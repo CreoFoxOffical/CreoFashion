@@ -67,7 +67,7 @@ function DemoSignIn({ returnTo }: { returnTo: "/account" | "/checkout" }) {
     <div className="demo-login-layout">
       <div className="demo-login-image">
         <div>
-          <p className="small-label">YOUR ANTRIC SPACE</p>
+          <p className="small-label">YOUR CreoFashion SPACE</p>
           <h2>
             Make it
             <br />
@@ -84,7 +84,7 @@ function DemoSignIn({ returnTo }: { returnTo: "/account" | "/checkout" }) {
           <span /> Showroom demo
         </p>
         <h1>
-          {mode === "signup" ? "Join ANTRIC" : "Welcome back"}
+          {mode === "signup" ? "Join CreoFashion" : "Welcome back"}
           <span className="brand-mark">.</span>
         </h1>
         <p className="muted">
@@ -198,7 +198,7 @@ function DemoSignIn({ returnTo }: { returnTo: "/account" | "/checkout" }) {
           }}
         >
           {mode === "signin"
-            ? "New to ANTRIC? Create an account"
+            ? "New to CreoFashion? Create an account"
             : "Already have an account? Sign in"}
         </button>
         <Link href="/shop" className="underlined-link">
@@ -313,7 +313,7 @@ export function AccountDashboard({
           <div className="profile-loyalty">
             <Gift size={25} />
             <div>
-              <strong>ANTRIC Club</strong>
+              <strong>CreoFashion Club</strong>
               <p>120 demo reward points</p>
             </div>
           </div>

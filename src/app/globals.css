@@ -109,7 +109,9 @@ h3 {
 }
 .wordmark {
   font-family: var(--font-display);
-  font-size: 41px;
+  font-size: 35px;
+  text-transform: uppercase;
+  white-space: nowrap;
   line-height: 1;
   font-weight: 700;
   letter-spacing: -0.025em;
@@ -1576,7 +1578,7 @@ h3 {
     flex-shrink: 0;
   }
   .wordmark {
-    font-size: 36px;
+    font-size: clamp(23px, 7vw, 32px);
     margin-right: auto;
   }
   .header-actions {
@@ -1793,7 +1795,7 @@ h3 {
     padding: 0 3%;
   }
   .wordmark {
-    font-size: 30px;
+    font-size: clamp(20px, 6.8vw, 29px);
   }
   .header-actions .icon-button,
   .search-button,
@@ -2727,7 +2729,7 @@ h3 {
   padding: 26px 17px;
 }
 .admin-sidebar .wordmark {
-  font-size: 46px;
+  font-size: 30px;
   margin: 0 12px 5px;
 }
 .admin-sidebar > .small-label {
@@ -3200,7 +3202,7 @@ h3 {
     padding: 15px 4%;
   }
   .admin-sidebar .wordmark {
-    font-size: 37px;
+    font-size: 28px;
     margin: 0 0 6px;
   }
   .admin-sidebar > .small-label {

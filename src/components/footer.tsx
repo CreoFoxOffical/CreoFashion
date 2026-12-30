@@ -7,7 +7,7 @@ export function Footer() {
       <div className="footer-grid">
         <div>
           <Link className="wordmark footer-logo" href="/">
-            ANTRIC<span className="brand-mark">.</span>
+            CreoFashion<span className="brand-mark">.</span>
           </Link>
           <p>
             Considered clothing for wherever
@@ -32,7 +32,7 @@ export function Footer() {
           <Link href="/policies/returns">Returns & exchanges</Link>
         </div>
         <div>
-          <h3>ANTRIC</h3>
+          <h3>CreoFashion</h3>
           <Link href="/about">
             Our story <ArrowUpRight size={13} />
           </Link>
@@ -47,7 +47,7 @@ export function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <span>© {new Date().getFullYear()} ANTRIC</span>
+        <span>© {new Date().getFullYear()} CreoFashion</span>
         <span>India · INR ₹</span>
         <span>Designed for everyday.</span>
       </div>

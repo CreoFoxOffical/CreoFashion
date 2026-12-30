@@ -267,7 +267,7 @@ export function ProductDetail({ product }: { product: Product }) {
             </p>
           </div>
           <div className="product-offer">
-            <strong>Extra 10% off with ANTRIC10</strong>
+            <strong>Extra 10% off with CREOFASHION10</strong>
             <p>Sample offer on orders of ₹999 or more.</p>
           </div>
           <div className="detail-accordion">

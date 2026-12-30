@@ -315,7 +315,7 @@ export function CheckoutPreview({ configured }: { configured: boolean }) {
               <div>
                 <input
                   id="coupon"
-                  placeholder="ANTRIC10"
+                  placeholder="CREOFASHION10"
                   value={coupon}
                   onChange={(event) => setCoupon(event.target.value)}
                 />

@@ -31,7 +31,7 @@ const faqs = [
   {
     question: "How do I use a coupon?",
     answer:
-      "Enter an available sample coupon such as ANTRIC10 at checkout. The discount is applied to eligible items and reflected in the order summary.",
+      "Enter an available sample coupon such as CREOFASHION10 at checkout. The discount is applied to eligible items and reflected in the order summary.",
   },
   {
     question: "Are payments processed?",
@@ -62,7 +62,7 @@ export function DemoHelp() {
             How can we help<span className="brand-mark">?</span>
           </h1>
           <p className="muted">
-            Everything you need to know about the ANTRIC experience.
+            Everything you need to know about the CreoFashion experience.
           </p>
         </div>
       </div>

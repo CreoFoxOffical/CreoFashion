@@ -106,7 +106,7 @@ export function Home() {
           <Image
             key={slide.image}
             src={slide.image}
-            alt="ANTRIC fashion collection"
+            alt="CreoFashion fashion collection"
             fill
             priority={activeIndex === 0}
             sizes="100vw"
@@ -239,7 +239,7 @@ export function Home() {
         <div className="editorial-photo">
           <Image
             src="/images/home-editorial.webp"
-            alt="ANTRIC neutral layers, styled for everyday wear"
+            alt="CreoFashion neutral layers, styled for everyday wear"
             fill
             sizes="(max-width: 700px) 100vw, 52vw"
           />

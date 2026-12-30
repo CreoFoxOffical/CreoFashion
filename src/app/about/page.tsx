@@ -15,7 +15,7 @@ export default function AboutPage() {
           Everyday, elevated<span className="brand-mark">.</span>
         </h1>
         <p>
-          ANTRIC is a clothing brand in development. Our storefront explores
+          CreoFashion is a clothing brand in development. Our storefront explores
           considered essentials, easy silhouettes and a wardrobe made to move
           with you.
         </p>

@@ -36,10 +36,10 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     try {
       const savedWishlist = JSON.parse(
-        localStorage.getItem("antric-wishlist") ?? "[]",
+        localStorage.getItem("creofashion-wishlist") ?? "[]",
       );
-      const savedCart = JSON.parse(localStorage.getItem("antric-cart") ?? "[]");
-      const viewed = JSON.parse(localStorage.getItem("antric-recent") ?? "[]");
+      const savedCart = JSON.parse(localStorage.getItem("creofashion-cart") ?? "[]");
+      const viewed = JSON.parse(localStorage.getItem("creofashion-recent") ?? "[]");
       if (Array.isArray(viewed))
         setRecentlyViewed(
           viewed
@@ -84,9 +84,9 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (!ready) return;
     try {
-      localStorage.setItem("antric-wishlist", JSON.stringify(wishlist));
-      localStorage.setItem("antric-cart", JSON.stringify(cart));
-      localStorage.setItem("antric-recent", JSON.stringify(recentlyViewed));
+      localStorage.setItem("creofashion-wishlist", JSON.stringify(wishlist));
+      localStorage.setItem("creofashion-cart", JSON.stringify(cart));
+      localStorage.setItem("creofashion-recent", JSON.stringify(recentlyViewed));
     } catch {
       /* Shopping still works in memory when browser storage is unavailable. */
     }

@@ -23,7 +23,7 @@ export function AccountForm({
   return (
     <div className="account-shell">
       <h1>
-        {mode === "signin" ? "Welcome back" : "Join ANTRIC"}
+        {mode === "signin" ? "Welcome back" : "Join CreoFashion"}
         <span className="brand-mark">.</span>
       </h1>
       <p className="muted">
@@ -128,7 +128,7 @@ export function AccountForm({
         }}
       >
         {mode === "signin"
-          ? "New to ANTRIC? Create an account"
+          ? "New to CreoFashion? Create an account"
           : "Already have an account? Sign in"}
       </button>
       <Link className="underlined-link" href="/shop">

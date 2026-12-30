@@ -68,10 +68,10 @@ export function Header() {
           <Link
             className="wordmark"
             href="/"
-            aria-label="ANTRIC home"
+            aria-label="CreoFashion home"
             onClick={() => setMenuOpen(false)}
           >
-            ANTRIC<span className="brand-mark">.</span>
+            CreoFashion<span className="brand-mark">.</span>
           </Link>
           <nav className="desktop-nav" aria-label="Main navigation">
             {nav.map((item) => (

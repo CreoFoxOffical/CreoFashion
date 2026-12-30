@@ -7,7 +7,7 @@ import { CollectionCards } from "@/components/collection-cards";
 export const metadata = {
   title: "Collections",
   description:
-    "Explore ANTRIC's curated streetwear, denim, everyday essentials and modern tailoring collections.",
+    "Explore CreoFashion's curated streetwear, denim, everyday essentials and modern tailoring collections.",
   alternates: { canonical: "/collections" },
 };
 
@@ -21,7 +21,7 @@ export default function CollectionsPage() {
       </p>
       <div className="collection-hero">
         <div className="collection-hero-copy">
-          <p className="small-label accent-label">THE ANTRIC EDIT</p>
+          <p className="small-label accent-label">THE CreoFashion EDIT</p>
           <h1>
             Dress for
             <br />
@@ -37,7 +37,7 @@ export default function CollectionsPage() {
         <div className="collection-hero-photo">
           <Image
             src="/images/campaign.webp"
-            alt="ANTRIC fashion lookbook"
+            alt="CreoFashion fashion lookbook"
             fill
             priority
             sizes="(max-width: 780px) 100vw, 55vw"
